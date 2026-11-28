@@ -119,3 +119,9 @@
 
 ---
 ---
+
+<img width="1200" height="630" alt="StagePeek 3D concert venue seat preview" src="https://stagepeek.live/brand/stagepeek-social.png" />
+<div align="center"> https://stagepeek.live </div>
+
+---
+---
