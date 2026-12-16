@@ -121,3 +121,8 @@
 ---
 <img width="3474" height="1828" alt="image" src="https://github.com/user-attachments/assets/e33a44f6-9c71-45ec-aba8-28787f6b3f47" />
 <div align="center"> https://premotio.com/ </div>
+
+---
+---
+<img width="1200" height="630" alt="egor.digital, design engineer portfolio with a WebGL portrait" src="https://egor.digital/og.jpg" />
+<div align="center"> https://egor.digital/ </div> PORTFOLIO
